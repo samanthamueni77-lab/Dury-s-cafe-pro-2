@@ -1,0 +1,17 @@
+body{
+    background-color: black;
+    border: 4px dotted red;
+}
+ol{
+    color: red;
+}
+h1{ color: red;}
+img{
+    text-align: end;
+    height: 350px;
+    width: 500px;
+}
+img,ol,h1{
+    text-align: center;
+}
+
